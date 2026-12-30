@@ -1,3 +1,6 @@
+User-agent: HySpider
+Disallow: /
+
 User-agent: *
 Allow: /
 
