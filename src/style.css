@@ -1,0 +1,67 @@
+* { box-sizing: border-box; }
+body {
+  max-width: 840px;
+  margin: auto;
+  padding: 40px 20px;
+  color: #20242a;
+  font: 15px/1.5 Lato, Arial, sans-serif;
+}
+a, button { color: #146bc0; text-decoration: none; }
+a:hover, button:hover, summary:hover { color: #c56100; text-decoration: underline; }
+h1, h2, h3, p { margin: 0; }
+h1, h2 { font-weight: 400; color: #111; }
+h1 { font-size: 32px; text-align: center; }
+h1 span { font-size: .72em; white-space: nowrap; }
+h2 { font-size: 23px; }
+header { display: flex; align-items: center; gap: 36px; }
+header p, #research p { margin-top: 12px; }
+.portrait { width: 215px; border-radius: 50%; display: block; }
+.links { text-align: center; margin-top: 16px; }
+.links, .resources { color: #939ba4; }
+.links a { margin: 0 5px; }
+section { margin-top: 32px; }
+.heading { display: flex; align-items: baseline; gap: 10px 22px; flex-wrap: wrap; }
+button {
+  font: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+button + button { margin-left: 12px; }
+button[aria-pressed=true] { color: #20242a; font-weight: bold; border-bottom: 2px solid #1772d0; }
+.note, footer { color: #616971; font-size: 13px; margin-top: 6px; }
+.year { font-size: 19px; margin-top: 22px; }
+.selected .year, .selected article:not(.featured) { display: none; }
+article {
+  display: grid;
+  grid-template-columns: 26% minmax(0, 1fr);
+  gap: 24px;
+  margin: 26px 0 34px;
+  scroll-margin-top: 16px;
+  font-size: 14px;
+  line-height: 1.45;
+}
+article:target { background: #fff9d9; outline: 8px solid #fff9d9; }
+article > div { grid-column: 2; }
+figure { margin: 0; align-self: center; }
+figure img { width: 100%; display: block; }
+article h3 { font-size: 16px; line-height: 1.3; margin-bottom: 4px; }
+.resources > * { margin-right: 4px; }
+summary { color: #146bc0; cursor: pointer; list-style: none; display: inline; }
+summary::-webkit-details-marker { display: none; }
+details { display: inline; }
+details:not([open]) { display: inline-block; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #f5f7fa; padding: 12px; color: #24292e; font-size: 12px; }
+.description { margin-top: 7px; }
+ul { padding-left: 18px; }
+footer { margin-top: 36px; border-top: 1px solid #e6e8ec; padding-top: 18px; text-align: center; }
+@media (max-width: 650px) {
+  body { padding: 24px 18px; }
+  header { flex-direction: column-reverse; gap: 12px; }
+  .portrait { width: 148px; }
+  h1 { font-size: 28px; }
+  article { display: block; font-size: 15px; }
+  figure { max-width: 310px; margin: 0 auto 16px; }
+  .links a { margin: 0 2px; }
+}
